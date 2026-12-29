@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100d16"><title>إلى حبيبتي ♡</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stars" aria-hidden="true"></div>
+<main>
+<section id="lock" class="lock-screen">
+  <div class="eyebrow">مساحة صغيرة… لعالمنا الكبير</div>
+  <div class="lock-heart">♡</div>
+  <h1>هذه الحكاية لا تفتح إلا بقلبك</h1>
+  <p class="muted">ارسمي القلب السري بتمرير إصبعك على النقاط</p>
+  <div class="pattern-wrap">
+    <svg id="pattern" viewBox="0 0 300 270" role="application" aria-label="نمط سري على شكل قلب">
+      <path class="heart-outline" d="M150 244 C125 218 28 157 28 88 C28 23 108 14 150 73 C192 14 272 23 272 88 C272 157 175 218 150 244Z"/>
+      <polyline id="trace" points=""/>
+      <g id="dots"></g>
+    </svg>
+  </div>
+  <div id="lockHint" class="hint">ابدئي من النقطة 1، ثم اتبعي المسار حول القلب حتى المركز</div>
+  <button id="resetPattern" class="text-button">إعادة المحاولة</button>
+</section>
+
+<section id="site" hidden>
+<header class="topbar"><a class="brand" href="#home">♡ <span>حكايتنا</span></a><nav>
+<a href="#photos">صورك</a><a href="#letter">رسالتي</a><a href="#days">أيامنا</a><a href="#song">لحنك</a>
+</nav></header>
+<section id="home" class="hero">
+  <div class="hero-content">
+    <span class="eyebrow">إلى أجمل صدفة في عمري</span>
+    <h1>أنتِ <em>الحب</em><br>وكل ما بعده تفاصيل.</h1>
+    <p>هنا جمعتُ بعضاً من قلبي… لأنكِ تستحقين عالماً يشبهكِ.</p>
+    <a class="gold-button" href="#letter">افتحي رسالتي <span>↙</span></a>
+  </div><div class="hero-mark">ح</div>
+  <div class="scroll-note">مرّري لاكتشاف حكايتنا <span>↓</span></div>
+</section>
+<section id="photos" class="section">
+ <div class="section-head"><span class="eyebrow">01 — أجمل تفاصيلك</span><h2>كل صورةٍ لكِ، <i>ذكرى أحبّها</i></h2><p>أربع لقطات منكِ… وأربع طرق تجعلين بها يومي أجمل.</p></div>
+ <label class="upload gold-button">＋ أضيفي صوراً أخرى <input id="photoInput" type="file" accept="image/*" multiple hidden></label>
+ <div id="gallery" class="gallery">
+  <figure class="photo-card"><img src="images/photo-1.jpg" alt="صورتها الأولى"><figcaption>تفاصيلك التي أحبها</figcaption></figure>
+  <figure class="photo-card"><img src="images/photo-2.jpg" alt="صورتها الثانية"><figcaption>ابتسامتكِ في قلبي</figcaption></figure>
+  <figure class="photo-card"><img src="images/photo-3.webp" alt="صورتها الثالثة"><figcaption>جمالكِ بطريقتكِ</figcaption></figure>
+  <figure class="photo-card"><img src="images/photo-4.jpg" alt="صورتها الرابعة"><figcaption>ذكرى أريد الاحتفاظ بها</figcaption></figure>
+ </div>
+</section>
+<section id="days" class="days-section">
+ <div class="section-head"><span class="eyebrow">02 — وقتنا الجميل</span><h2>130 يوماً… <i>وما زالت البداية</i></h2><p>منذ 21 أوت 2026 بدأت حكاية لم أكن أعرف أنها ستصبح أجمل ما في أيامي.</p></div>
+ <div class="counter"><div class="orbit"></div><strong>130</strong><span>يوماً معاً</span><div class="counter-note">منذ 21 أوت 2026 — 130 يوماً من الضحكات والاهتمام واللحظات التي أتمنى أن تتكرر للأبد.</div></div>
+</section>
+<section id="letter" class="section letter-section">
+ <div class="section-head"><span class="eyebrow">03 — من قلبي إليكِ</span><h2>رسالة <i>لا تشبه سواها</i></h2></div>
+ <article class="letter-card"><div class="letter-symbol">❝</div>
+ <p>إلى حبيبتي…</p>
+ <p>لا أعرف إن كانت الكلمات قادرة على حمل كل ما أشعر به تجاهكِ، لكنني سأحاول. منذ دخلتِ حياتي، صار للأيام وجهٌ ألطف، وللتفاصيل الصغيرة معنى أكبر. أحياناً تكفيني فكرة أنكِ موجودة في هذا العالم حتى أشعر أن شيئاً جميلاً ينتظرني.</p>
+ <p>أحب فيكِ ما يظهر وما لا يراه الآخرون؛ ضحكتكِ، عفويتكِ، طريقتكِ في الكلام، وحتى التفاصيل التي قد لا تنتبهين إليها. لا أريد أن تكون هذه الرسالة مجرد كلام جميل، بل تذكيراً لكِ بأنكِ شخص غالٍ جداً، وأن وجودكِ ليس أمراً عادياً بالنسبة إليّ.</p>
+ <p>مرّت 130 يوماً منذ بدأت حكايتنا، وما زلت أريد أن أعرف عنكِ أكثر، وأن أشارككِ أياماً كثيرة، وأصنع معكِ ذكريات نبتسم كلما تذكرناها. لا أعدكِ بحياة مثالية، لكنني أتمنى أن أكون صادقاً معكِ، حنوناً عليكِ، وحاضراً حين تحتاجينني.</p>
+ <p class="signature">أنتِ لستِ مجرد فصل جميل في حياتي… أنتِ الحكاية التي أتمنى أن تستمر. أحبكِ. <span>♡</span></p><div class="letter-seal">ح</div></article>
+</section>
+<section id="song" class="song-section">
+ <span class="eyebrow">04 — نغمة تشبهكِ</span><h2>لو كان للحبّ <i>صوت</i></h2><p>أضيفي أغنيتكما المفضلة لتكون جزءاً من هذه الصفحة.</p>
+ <label class="audio-upload">اختاري أغنية <input id="audioInput" type="file" accept="audio/*" hidden></label>
+ <audio id="audioPlayer" controls hidden></audio><div class="moon">☾</div>
+</section>
+<footer>صُنعت بكل الحب <span>♡</span> من أجلكِ — ح</footer>
+</section>
+</main>
+<script src="script.js"></script>
+</body></html>
