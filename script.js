@@ -21,3 +21,13 @@ document.getElementById('audioInput').addEventListener('change',e=>{const f=e.ta
 function startHearts(){const layer=document.getElementById('floatingHearts');setInterval(()=>{const h=document.createElement('span');h.className='float-heart';h.textContent=Math.random()>.5?'♡':'♥';h.style.left=Math.random()*100+'%';h.style.fontSize=(12+Math.random()*18)+'px';h.style.animationDuration=(7+Math.random()*7)+'s';layer.append(h);setTimeout(()=>h.remove(),15000)},1100)}
 document.getElementById('confettiBtn').onclick=()=>{for(let i=0;i<45;i++){const h=document.createElement('span');h.className='float-heart';h.textContent=['♡','♥','✦','✧'][i%4];h.style.left=Math.random()*100+'%';h.style.fontSize=(14+Math.random()*28)+'px';h.style.animationDuration=(3+Math.random()*4)+'s';document.getElementById('floatingHearts').append(h);setTimeout(()=>h.remove(),8000)}document.getElementById('modalText').textContent='يا منار… أتمنى أن تتذكري دائماً أنكِ محبوبة، وأن هناك قلباً يتمنى لكِ أجمل الأيام. أحبكِ ♡';document.getElementById('modal').hidden=false};
 document.getElementById('closeModal').onclick=()=>document.getElementById('modal').hidden=true;document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')e.currentTarget.hidden=true});
+
+// عدد الأيام يتحدث تلقائياً
+document.querySelectorAll('.daysNow').forEach(el=>el.textContent=Math.floor((Date.now()-startDate.getTime())/86400000));
+
+// الأغنية: تبدأ بعد فتح القفل
+const song=document.getElementById('audioPlayer');
+song.addEventListener('error',()=>song.hidden=true);
+if(song.error)song.hidden=true;
+svg.addEventListener('pointerup',()=>{if(unlocked&&!song.hidden)song.play().catch(()=>{})});
+
