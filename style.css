@@ -52,3 +52,11 @@ h1,h2,h3{font-family:Amiri,serif}.hero p,.hero-note{color:#ffd9e4}
 #env.open i{transform:rotateX(180deg)}#env.open span{opacity:0}
 .love-letter{transition:.9s;max-height:1500px}.love-letter.folded{max-height:0;opacity:0;overflow:hidden;padding-block:0;margin-block:0;border-width:0;visibility:hidden}
 .petal{position:fixed;top:0;left:0;width:13px;height:17px;border-radius:80% 0 80% 50%;background:#f08cadaa;pointer-events:none;z-index:15}
+.curtain{position:fixed;inset:0;z-index:200;display:flex;direction:ltr}.curtain i{flex:1;background:repeating-linear-gradient(90deg,#4d1029 0 30px,#7a1c43 55px,#4d1029 80px);transition:transform 2s ease-in-out}.curtain i:first-child{border-right:4px solid var(--gold)}
+.curtain.open i:first-child{transform:translateX(-101%)}.curtain.open i:last-child{transform:translateX(101%)}
+h1,.section-title h2,.final-section h2{font-family:'Aref Ruqaa',Amiri,serif}
+.section-title h2,.section-title h2 i,.hero h1 em{background:linear-gradient(100deg,#c23a6b 35%,#f3cf85 50%,#c23a6b 65%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 5s linear infinite;padding-block:6px}
+@keyframes shine{from{background-position:100% 0}to{background-position:-150% 0}}
+.chapter::before,.chapter::after{content:"";position:absolute;width:90px;height:90px;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 90' fill='none' stroke='%23d9a85b' stroke-width='1.5'%3E%3Cpath d='M4 86Q4 4 86 4M14 60q18-4 20-22M60 14q-4 18-22 20'/%3E%3Cg fill='%23f08cad' stroke='none'%3E%3Ccircle cx='22' cy='14' r='7'/%3E%3Ccircle cx='14' cy='22' r='7'/%3E%3Ccircle cx='27' cy='25' r='7'/%3E%3C/g%3E%3Ccircle cx='21' cy='21' r='4' fill='%23d9a85b'/%3E%3C/svg%3E")}
+.chapter::before{top:8px;right:8px;transform:scaleX(-1)}.chapter::after{bottom:8px;left:8px;transform:scaleY(-1)}
+.wave{height:28px;max-width:1000px;margin:-24px auto;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='28'%3E%3Cpath d='M0 14Q15 0 30 14T60 14' fill='none' stroke='%23d9a85b' stroke-width='2'/%3E%3C/svg%3E") repeat-x}
