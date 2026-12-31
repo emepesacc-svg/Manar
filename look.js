@@ -10,3 +10,19 @@ addEventListener('scroll',tint);tint();
 // ظهور الصور واحدة بعد الأخرى
 document.querySelectorAll('.photo-card').forEach((p,i)=>p.style.transitionDelay=(i%4)*.25+'s');
 })();
+
+(()=>{
+const add=(cls,html='')=>{const e=document.createElement('div');e.className=cls;e.innerHTML=html;e.setAttribute('aria-hidden','true');document.body.append(e);return e};
+// شاشة تحميل
+const l=add('loader','<svg viewBox="0 0 100 90"><path pathLength="1" d="M50 82C10 55 5 35 12 20C22 2 44 6 50 24C56 6 78 2 88 20C95 35 90 55 50 82Z"/></svg>');
+setTimeout(()=>l.classList.add('done'),1900);setTimeout(()=>l.remove(),2600);
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+// هالة تتبع الإصبع
+const g=add('glow'),move=e=>{g.style.translate=e.clientX+'px '+e.clientY+'px';g.style.opacity=1};
+addEventListener('pointermove',move);addEventListener('pointerdown',move);
+// فراشات
+for(let i=0;i<3;i++){const f=add('fly','<span>🦋</span>');f.style.top=18+i*28+'%';f.style.animationDuration=22+i*7+'s';f.style.animationDelay=-i*9+'s'}
+// عمق عند النزول
+const art=document.querySelector('.hero-art'),h1=document.querySelector('.hero h1');
+addEventListener('scroll',()=>{if(scrollY<innerHeight){if(art)art.style.translate='0 '+scrollY*.18+'px';if(h1)h1.style.translate='0 '+scrollY*.08+'px'}});
+})();
