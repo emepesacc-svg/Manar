@@ -78,3 +78,14 @@ h1,.section-title h2,.final-section h2{font-family:'Aref Ruqaa',Amiri,serif}
 .timeline article{border:0;border-radius:14px;padding-bottom:70px;background:radial-gradient(circle at 0 calc(100% - 52px),transparent 12px,#fff6e6 13px) left/51% 100% no-repeat,radial-gradient(circle at 100% calc(100% - 52px),transparent 12px,#fff6e6 13px) right/51% 100% no-repeat;position:relative;filter:drop-shadow(0 10px 14px #4d102933);box-shadow:none}
 .timeline article::after{content:"♥ تذكرة ذكرى";position:absolute;inset:auto 18px 14px;border-top:2px dashed var(--gold);padding-top:10px;color:var(--deep);font-size:13px}
 .timeline b{display:inline-block;padding:6px 12px;border:3px dotted var(--deep);background:#ffe3ec;rotate:-5deg}
+.gift{position:fixed;inset:0;z-index:250;display:grid;place-content:center;justify-items:center;background:radial-gradient(circle,#7a1c43,#2e0818);color:#ffe8ef;transition:opacity .6s .8s}.gift.open{opacity:0;pointer-events:none}
+.gift button{position:relative;width:170px;height:140px;border:0;cursor:pointer;background:linear-gradient(90deg,#f08cad 42%,#d9a85b 42% 58%,#f08cad 58%)}
+.gift i{position:absolute;left:-10px;right:-10px;top:-26px;height:36px;background:linear-gradient(90deg,#c23a6b 43%,#d9a85b 43% 57%,#c23a6b 57%);transition:.9s}.gift b::after{content:"🎀";position:absolute;top:-68px;left:55px;font-size:52px;transition:.9s}
+.gift.open i{transform:translateY(-140px) rotate(-18deg)}.gift.open b::after{transform:translateY(-190px)}
+.arch{max-width:480px;margin:30px auto 0;padding:0 24px}.arch svg{width:100%}.arch text{font:44px 'Aref Ruqaa',Amiri;fill:#c23a6b}
+.thread.garden{background:linear-gradient(#5f8a55 var(--g,0%),#5f8a5522 var(--g,0%))}.thread.garden i{display:none}
+.thread.garden a{border:0;background:none;width:22px;height:22px;right:-10px;font-size:18px;line-height:22px;text-decoration:none;transform:scale(.2);transition:transform .7s}.thread.garden a.bloom{transform:scale(1.15)}
+#globe{display:block;margin:auto;position:relative;width:min(300px,80vw);aspect-ratio:1;border-radius:50%;overflow:hidden;padding:0;cursor:pointer;border:6px solid #fff;box-shadow:inset 0 0 40px #fff,0 0 0 3px var(--gold),0 24px 40px #4d102944}
+#globe img{width:100%;height:100%;object-fit:cover;object-position:center 25%}#globe.shake{animation:sh .3s 4}@keyframes sh{25%{rotate:-6deg}75%{rotate:6deg}}
+.flake{position:absolute;top:-10%;color:#ffd9e4;text-shadow:0 0 6px #c23a6b;font-size:20px;animation:snow 2.4s linear both;pointer-events:none}@keyframes snow{to{top:105%}}
+.write h2{clip-path:inset(-20% 0 -20% 100%);transition:clip-path 1.6s}.write.written h2{clip-path:inset(-20% 0)}
