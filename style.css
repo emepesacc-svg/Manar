@@ -59,6 +59,22 @@ h1,.section-title h2,.final-section h2{font-family:'Aref Ruqaa',Amiri,serif}
 .loader{position:fixed;inset:0;z-index:300;display:grid;place-items:center;background:#3a0b1f;transition:opacity .6s}.loader.done{opacity:0;pointer-events:none}
 .loader svg{width:130px;fill:none;stroke:#d9a85b;stroke-width:2.5}.loader path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.7s ease forwards}@keyframes draw{to{stroke-dashoffset:0}}
 .glow{position:fixed;top:-110px;left:-110px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,#f08cad55,transparent 70%);pointer-events:none;z-index:90;opacity:0;direction:ltr}
-.fly{position:fixed;left:0;z-index:16;pointer-events:none;font-size:26px;animation:cross linear infinite}.fly span{display:block;animation:flap .5s ease-in-out infinite alternate}
-@keyframes cross{from{transform:translate(-10vw,0)}50%{transform:translate(50vw,-12vh)}to{transform:translate(110vw,4vh)}}@keyframes flap{to{transform:scaleX(.45)}}
 .love-letter{background-color:#fbf1dc;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .35 0 0 0 0 .2 0 0 0 .14 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");box-shadow:inset 0 0 50px #a9772f33,0 20px 40px #4d102933}
+/* صورة كبيرة واسم */
+.hero{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;position:relative;overflow:hidden;padding:0 20px 100px}
+.hero>*:not(.hero-art):not(.bouquet){position:relative;z-index:2}
+.hero .hero-art{position:absolute;inset:0;max-width:none;width:100%;height:100%;aspect-ratio:auto;margin:0;z-index:0;overflow:hidden}
+.hero-art::before{content:"";position:absolute;inset:-30px;background:url(images/photo-1.jpg) center/cover;filter:blur(24px) brightness(.6)}
+.hero-art img{position:relative;border:0;padding:0;border-radius:0;box-shadow:none;object-fit:contain}
+.hero-art::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,#3a0b1fee 92%)}
+.hero h1,.hero .pill,.hero .hero-note,.hero .hero-art figcaption{display:none}
+.bigname{font:700 clamp(90px,22vw,200px)/1.2 'Aref Ruqaa',Amiri;color:#fff;text-shadow:0 8px 30px #000a}
+@media(max-width:760px){.hero-art img{object-fit:cover;object-position:center top}}
+.bouquet{position:absolute;bottom:-20px;right:-30px;width:clamp(120px,24vw,230px);z-index:1;pointer-events:none}.bouquet:last-child{right:auto;left:-30px;transform:scaleX(-1)}
+.bouquet g g{animation:bloom 1.4s ease both;transform-origin:0 0}@keyframes bloom{from{transform:scale(0) rotate(-90deg)}}
+/* فيونكات */
+.section-title h2::before{content:"";display:block;width:74px;height:46px;margin:0 auto;-webkit-text-fill-color:initial;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 74 46' fill='%23f08cad' stroke='%23c23a6b' stroke-width='1.5'%3E%3Cpath d='M37 18C20-2 2 2 5 18s20 10 32 0zM37 18C54-2 72 2 69 18s-20 10-32 0zM34 22L20 43l10-2 3 4 7-21zM40 22l14 21-10-2-3 4-7-21z'/%3E%3Ccircle cx='37' cy='19' r='6'/%3E%3C/svg%3E") center/contain no-repeat}
+/* تذاكر وطوابع */
+.timeline article{border:0;border-radius:14px;padding-bottom:70px;background:radial-gradient(circle at 0 calc(100% - 52px),transparent 12px,#fff6e6 13px) left/51% 100% no-repeat,radial-gradient(circle at 100% calc(100% - 52px),transparent 12px,#fff6e6 13px) right/51% 100% no-repeat;position:relative;filter:drop-shadow(0 10px 14px #4d102933);box-shadow:none}
+.timeline article::after{content:"♥ تذكرة ذكرى";position:absolute;inset:auto 18px 14px;border-top:2px dashed var(--gold);padding-top:10px;color:var(--deep);font-size:13px}
+.timeline b{display:inline-block;padding:6px 12px;border:3px dotted var(--deep);background:#ffe3ec;rotate:-5deg}

@@ -20,9 +20,13 @@ if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
 // هالة تتبع الإصبع
 const g=add('glow'),move=e=>{g.style.translate=e.clientX+'px '+e.clientY+'px';g.style.opacity=1};
 addEventListener('pointermove',move);addEventListener('pointerdown',move);
-// فراشات
-for(let i=0;i<3;i++){const f=add('fly','<span>🦋</span>');f.style.top=18+i*28+'%';f.style.animationDuration=22+i*7+'s';f.style.animationDelay=-i*9+'s'}
 // عمق عند النزول
 const art=document.querySelector('.hero-art'),h1=document.querySelector('.hero h1');
 addEventListener('scroll',()=>{if(scrollY<innerHeight){if(art)art.style.translate='0 '+scrollY*.18+'px';if(h1)h1.style.translate='0 '+scrollY*.08+'px'}});
 })();
+
+// باقة ورد تتفتح خلف الصورة
+(()=>{const b=document.createElement('div');b.className='bouquet';b.setAttribute('aria-hidden','true');
+const rose=(x,y,s,d)=>`<g transform="translate(${x} ${y}) scale(${s})"><g style="animation-delay:${d}s"><circle r="30" fill="#f08cad"/><circle r="21" fill="#e56a94"/><circle r="13" fill="#c23a6b"/><path d="M-8 0q8-12 16 0q-8 9-12 1" fill="none" stroke="#ffd9e4" stroke-width="2"/></g></g>`;
+b.innerHTML='<svg viewBox="0 0 220 220"><path d="M110 215Q80 130 50 80M110 215Q115 120 110 45M110 215Q145 140 175 90" fill="none" stroke="#7d9a6a" stroke-width="4"/>'+rose(50,80,1,.4)+rose(110,45,1.2,.9)+rose(175,90,.9,1.4)+rose(105,115,.8,1.9)+'</svg>';
+const h=document.querySelector('.hero');h.append(b,b.cloneNode(true))})();
