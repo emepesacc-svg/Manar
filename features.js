@@ -19,10 +19,6 @@ let n=0;const game=$('game');
 const spawn=()=>{const h=document.createElement('button');h.className='catch';h.textContent='♥';h.style.left=R()*84+'%';h.style.top=R()*78+'%';game.append(h);const t=setTimeout(()=>{h.remove();spawn()},1600);
 h.onpointerdown=()=>{clearTimeout(t);h.remove();$('score').textContent=++n;if(n<20)spawn();else game.innerHTML='<p class="win">ربحتِ! قلبي كله لكِ ♡</p>'}};
 $('start').onclick=e=>{e.target.remove();spawn()};
-// الظرف يخرج الرسالة
-const letter=document.querySelector('.love-letter'),env=$('env');
-if(letter){env.after(letter);letter.classList.add('folded')}
-env.onclick=()=>{env.classList.add('open');setTimeout(()=>letter&&letter.classList.remove('folded'),500)};
 // بتلات تبتعد عن الإصبع
 if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
 const petals=Array.from({length:18},()=>{const e=document.createElement('i');e.className='petal';document.body.append(e);return{e,x:R()*innerWidth,y:R()*innerHeight,v:.5+R(),vx:0}});
